@@ -52,7 +52,7 @@
     "@changesets/types": "6.1.0",
     "@praha/oxlint-config-standard": "1.0.3",
     "@rslib/core": "0.23.2",
-    "@tsconfig/strictest": "2.0.8",
+    "@tsconfig/strictest": "2.0.9",
     "@types/node": "24.13.3",
     "@types/validate-npm-package-name": "4.0.2",
     "@types/which": "3.0.4",
