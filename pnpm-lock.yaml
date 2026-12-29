@@ -55,8 +55,8 @@ importers:
         specifier: 4.0.2
         version: 4.0.2
       '@types/which':
-        specifier: 3.0.4
-        version: 3.0.4
+        specifier: 3.0.5
+        version: 3.0.5
       memfs:
         specifier: 4.68.1
         version: 4.68.1
@@ -890,8 +890,8 @@ packages:
   '@types/validate-npm-package-name@4.0.2':
     resolution: {integrity: sha512-lrpDziQipxCEeK5kWxvljWYhUvOiB2A9izZd9B2AFarYAkqZshb4lPbRs7zKEic6eGtH8V/2qJW+dPp9OtF6bw==}
 
-  '@types/which@3.0.4':
-    resolution: {integrity: sha512-liyfuo/106JdlgSchJzXEQCVArk0CvevqPote8F8HgWgJ3dRCcTHgJIsLDuee0kxk/mhbInzIZk3QWSZJ8R+2w==}
+  '@types/which@3.0.5':
+    resolution: {integrity: sha512-0XNhxZVvA5qKrcZdhbnITGC1lLML2UWsZKu1inFl0eUTcfELLb6KP5boNuUIMjZGydoBdAcq6S6cPjBouNPrzA==}
 
   '@typescript-eslint/types@8.67.0':
     resolution: {integrity: sha512-sBtgslww8nsMYUjhdPBiSyUqSzT8uR6g93A2QXnQC8+cGdjz0CyaOdqHDRJb1AtORbZCNUJBBeFA/tNR2uQmww==}
@@ -2860,7 +2860,7 @@ snapshots:
 
   '@types/validate-npm-package-name@4.0.2': {}
 
-  '@types/which@3.0.4': {}
+  '@types/which@3.0.5': {}
 
   '@typescript-eslint/types@8.67.0': {}
 
